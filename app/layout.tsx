@@ -21,8 +21,8 @@ const body = Poppins({
 const siteData = rawData as SiteData;
 
 export const metadata: Metadata = {
-  title: "Showfinity Event Management",
-  description: "Entertainment Without Limits. Luxury event planning for weddings, corporate events, concerts and brand experiences.",
+  title: siteData.common.meta.title,
+  description: siteData.common.meta.description,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

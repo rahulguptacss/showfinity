@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-body);
-  --font-display: var(--font-display);
+  --font-sans: var(--font-body), "Poppins", sans-serif;
 }
 
 html {
@@ -10,10 +9,23 @@ html {
 }
 
 body {
-  font-family: var(--font-body), sans-serif;
+  font-family: var(--font-body), "Poppins", sans-serif;
   overflow-x: hidden;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
 .font-display {
-  font-family: var(--font-display), serif;
+  font-family: var(--font-display), "Playfair Display", serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
 }

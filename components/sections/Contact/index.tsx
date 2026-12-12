@@ -4,6 +4,7 @@ import { FormEvent, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, ChevronDown, Clock, Mail, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import type { ContactData, ContactField } from "../../types";
 
 function SelectField({ field, invalid }: { field: ContactField; invalid: boolean }) {
@@ -55,8 +56,8 @@ function SelectField({ field, invalid }: { field: ContactField; invalid: boolean
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Contact({ data }: { data: ContactData }) {
+  const router = useRouter();
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [sent, setSent] = useState(false);
 
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -69,7 +70,7 @@ export default function Contact({ data }: { data: ContactData }) {
       if (field.type === "tel" && value && !/^[0-9+\-\s]{8,}$/.test(value)) next[field.name] = "Enter a valid phone number.";
     });
     setErrors(next);
-    setSent(Object.keys(next).length === 0);
+    if (Object.keys(next).length === 0) router.push("/thank-you");
   };
 
   const details = [
@@ -170,7 +171,6 @@ export default function Contact({ data }: { data: ContactData }) {
                 <ArrowUpRight className="h-4 w-4" />
               </span>
             </button>
-            {sent && <p className="mt-3 text-sm text-[#151515]">{data.success_text}</p>}
           </motion.form>
         </div>
 

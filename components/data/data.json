@@ -1,10 +1,14 @@
 {
   "common": {
+    "meta": {
+      "title": "Showfinity Event Management",
+      "description": "Entertainment Without Limits. Luxury event planning for weddings, corporate events, concerts and brand experiences."
+    },
     "Header": {
       "logo_text": "Showfinity",
       "logo_tagline": "Event Management",
-      "logo_image": "/logo/logo.png",
-      "logo_image_top": "/logo/logo1.png",
+      "logo_image": "/logo/logo.webp",
+      "logo_image_top": "/logo/logo1.webp",
       "links": [
         {
           "name": "Home",
@@ -12,7 +16,21 @@
         },
         {
           "name": "About",
-          "href": "/about"
+          "href": "/about",
+          "children": [
+            {
+              "name": "Our Mission",
+              "href": "/mission"
+            },
+            {
+              "name": "Our Vision",
+              "href": "/vision"
+            },
+            {
+              "name": "Why Choose Us",
+              "href": "/why-choose-us"
+            }
+          ]
         },
         {
           "name": "Services",
@@ -35,6 +53,52 @@
           "href": "/blog"
         },
         {
+          "name": "Pages",
+          "children": [
+            {
+              "name": "FAQ",
+              "href": "/faq"
+            },
+            {
+              "name": "Our Team",
+              "href": "/team"
+            },
+            {
+              "name": "Our Partners",
+              "href": "/partners"
+            },
+            {
+              "name": "Careers",
+              "href": "/careers"
+            },
+            {
+              "name": "Policy",
+              "children": [
+                {
+                  "name": "Privacy Policy",
+                  "href": "/privacy-policy"
+                },
+                {
+                  "name": "Refund Policy",
+                  "href": "/refund-policy"
+                },
+                {
+                  "name": "Disclaimer",
+                  "href": "/disclaimer"
+                },
+                {
+                  "name": "Terms & Conditions",
+                  "href": "/terms-and-conditions"
+                },
+                {
+                  "name": "Sitemap",
+                  "href": "/sitemap"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "Contact",
           "href": "/contact"
         }
@@ -45,7 +109,7 @@
       "menu_close": "Close menu"
     },
     "Footer": {
-      "logo_image": "/logo/logo1.png",
+      "logo_image": "/logo/logo1.webp",
       "logo_alt": "Showfinity",
       "description": "Creating unforgettable event experiences with creativity, precision and passion.",
       "quick_title": "Quick Links",
@@ -59,31 +123,47 @@
           "href": "/about"
         },
         {
-          "name": "Services",
-          "href": "/services"
-        },
-        {
           "name": "Events",
           "href": "/events"
-        }
-      ],
-      "support_title": "Support",
-      "support_links": [
+        },
+        {
+          "name": "Blog",
+          "href": "/blog"
+        },
         {
           "name": "Gallery",
           "href": "/gallery"
         },
         {
-          "name": "Testimonials",
-          "href": "/testimonials"
-        },
-        {
-          "name": "Contact",
+          "name": "Contact Us",
           "href": "/contact"
+        }
+      ],
+      "support_title": "Services",
+      "support_links": [
+        {
+          "name": "Wedding Planning",
+          "href": "/services/wedding-planning"
         },
         {
-          "name": "Get a Quote",
-          "href": "/quote"
+          "name": "Corporate Events",
+          "href": "/services/corporate-events"
+        },
+        {
+          "name": "Concerts & Live Shows",
+          "href": "/services/concerts-live-shows"
+        },
+        {
+          "name": "Exhibitions & Trade Shows",
+          "href": "/services/exhibitions-trade-shows"
+        },
+        {
+          "name": "Brand Launches",
+          "href": "/services/brand-launches"
+        },
+        {
+          "name": "Celebrity Management",
+          "href": "/services/celebrity-management"
         }
       ],
       "contact_title": "Get in Touch",
@@ -126,26 +206,15 @@
               "title": "Showfinity Event Management",
               "pageName": "Home",
               "components": [
-                {
-                  "key": "HeroSection",
-                  "component": "Hero"
-                },
-                {
-                  "key": "AboutSection",
-                  "component": "About"
-                },
-                {
-                  "key": "ServicesSection",
-                  "component": "Services"
-                },
-                {
-                  "key": "EventsSection",
-                  "component": "Events"
-                },
-                {
-                  "key": "ProcessSection",
-                  "component": "Process"
-                }
+                { "key": "HeroSection", "component": "Hero" },
+                { "key": "AboutSection", "component": "About" },
+                { "key": "StatisticsSection", "component": "Statistics" },
+                { "key": "ServicesSection", "component": "Services" },
+                { "key": "ProcessSection", "component": "Process" },
+                { "key": "EventsSection", "component": "Events", "limit": 3 },
+                { "key": "TestimonialsSection", "component": "Testimonials" },
+                { "key": "BlogSection", "component": "Blog" },
+                { "key": "CtaSection", "component": "Cta" }
               ]
             },
             "about": {
@@ -157,13 +226,145 @@
                 "home_label": "Home"
               },
               "components": [
+                { "key": "BreadcrumbSection", "component": "Breadcrumb" },
+                { "key": "AboutSection", "component": "About" },
+                { "key": "StatisticsSection", "component": "Statistics" },
+                { "key": "TeamSection", "component": "Team" }
+              ]
+            },
+            "mission": {
+              "title": "Our Mission",
+              "pageName": "Our Mission",
+              "breadcrumb": {
+                "title": "Our Mission",
+                "current": "Mission",
+                "home_label": "Home"
+              },
+              "components": [
                 {
                   "key": "BreadcrumbSection",
                   "component": "Breadcrumb"
                 },
                 {
-                  "key": "AboutSection",
-                  "component": "About"
+                  "key": "MissionSection",
+                  "component": "Mission"
+                }
+              ]
+            },
+            "vision": {
+              "title": "Our Vision",
+              "pageName": "Our Vision",
+              "breadcrumb": {
+                "title": "Our Vision",
+                "current": "Vision",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "VisionSection",
+                  "component": "Vision"
+                }
+              ]
+            },
+            "why": {
+              "title": "Why Choose Us",
+              "pageName": "Why Choose Us",
+              "breadcrumb": {
+                "title": "Why Choose Us",
+                "current": "Why Choose Us",
+                "home_label": "Home"
+              },
+              "components": [
+                { "key": "BreadcrumbSection", "component": "Breadcrumb" },
+                { "key": "WhySection", "component": "Why" },
+                { "key": "PromiseSection", "component": "Promise" }
+              ]
+            },
+            "faq": {
+              "title": "FAQ",
+              "pageName": "FAQ",
+              "breadcrumb": {
+                "title": "Frequently Asked Questions",
+                "current": "FAQ",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                },
+                {
+                  "key": "CtaSection",
+                  "component": "Cta"
+                }
+              ]
+            },
+            "team": {
+              "title": "Our Team",
+              "pageName": "Our Team",
+              "breadcrumb": {
+                "title": "Our Team",
+                "current": "Team",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "TeamSection",
+                  "component": "Team"
+                }
+              ]
+            },
+            "partners": {
+              "title": "Our Partners",
+              "pageName": "Our Partners",
+              "breadcrumb": {
+                "title": "Our Partners",
+                "current": "Partners",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "PartnersSection",
+                  "component": "Partners"
+                },
+                {
+                  "key": "StatisticsSection",
+                  "component": "Statistics"
+                }
+              ]
+            },
+            "sitemap": {
+              "title": "Sitemap",
+              "pageName": "Sitemap",
+              "breadcrumb": {
+                "title": "Sitemap",
+                "current": "Sitemap",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "SitemapSection",
+                  "component": "Sitemap"
                 }
               ]
             },
@@ -303,6 +504,172 @@
                   "component": "Contact"
                 }
               ]
+            },
+            "privacy-policy": {
+              "title": "Privacy Policy",
+              "pageName": "Privacy Policy",
+              "breadcrumb": {
+                "title": "Privacy Policy",
+                "current": "Privacy",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "PolicySection",
+                  "component": "Policy"
+                }
+              ]
+            },
+            "refund-policy": {
+              "title": "Refund Policy",
+              "pageName": "Refund Policy",
+              "breadcrumb": {
+                "title": "Refund Policy",
+                "current": "Refund",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "PolicySection",
+                  "component": "Policy"
+                }
+              ]
+            },
+            "disclaimer": {
+              "title": "Disclaimer",
+              "pageName": "Disclaimer",
+              "breadcrumb": {
+                "title": "Disclaimer",
+                "current": "Disclaimer",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "PolicySection",
+                  "component": "Policy"
+                }
+              ]
+            },
+            "terms-and-conditions": {
+              "title": "Terms & Conditions",
+              "pageName": "Terms & Conditions",
+              "breadcrumb": {
+                "title": "Terms & Conditions",
+                "current": "Terms",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "PolicySection",
+                  "component": "Policy"
+                }
+              ]
+            },
+            "careers": {
+              "title": "Careers",
+              "pageName": "Careers",
+              "breadcrumb": {
+                "title": "Careers",
+                "current": "Careers",
+                "home_label": "Home"
+              },
+              "components": [
+                {
+                  "key": "BreadcrumbSection",
+                  "component": "Breadcrumb"
+                },
+                {
+                  "key": "CareersSection",
+                  "component": "Careers"
+                }
+              ]
+            },
+            "thank-you": {
+              "title": "Thank You",
+              "pageName": "Thank You",
+              "breadcrumb": {
+                "title": "Thank You",
+                "current": "Thank You",
+                "home_label": "Home"
+              },
+              "components": [
+                { "key": "ThankYouSection", "component": "ThankYou" }
+              ]
+            },
+            "not-found": {
+              "title": "Page Not Found",
+              "pageName": "Not Found",
+              "components": [
+                { "key": "NotFoundSection", "component": "NotFound" }
+              ]
+            },
+            "event-detail": {
+              "title": "Event",
+              "pageName": "Event",
+              "breadcrumb": {
+                "title": "Event",
+                "current": "Event",
+                "home_label": "Home"
+              },
+              "components": [
+                { "key": "BreadcrumbSection", "component": "Breadcrumb" },
+                { "key": "EventDetailSection", "component": "EventDetail" }
+              ]
+            },
+            "service-detail": {
+              "title": "Service",
+              "pageName": "Service",
+              "breadcrumb": {
+                "title": "Service",
+                "current": "Service",
+                "home_label": "Home"
+              },
+              "components": [
+                { "key": "BreadcrumbSection", "component": "Breadcrumb" },
+                { "key": "ServiceDetailSection", "component": "ServiceDetail" }
+              ]
+            },
+            "blog-detail": {
+              "title": "Blog",
+              "pageName": "Blog",
+              "breadcrumb": {
+                "title": "Blog",
+                "current": "Blog",
+                "home_label": "Home"
+              },
+              "components": [
+                { "key": "BreadcrumbSection", "component": "Breadcrumb" },
+                { "key": "BlogDetailSection", "component": "BlogDetail" }
+              ]
+            },
+            "team-detail": {
+              "title": "Team",
+              "pageName": "Team",
+              "breadcrumb": {
+                "title": "Team",
+                "current": "Team",
+                "home_label": "Home"
+              },
+              "components": [
+                { "key": "BreadcrumbSection", "component": "Breadcrumb" },
+                { "key": "TeamProfileSection", "component": "TeamProfile" }
+              ]
             }
           },
           "sections": {
@@ -320,21 +687,21 @@
                   "eyebrow": "Events That",
                   "title": "Create Lasting Memories",
                   "description": "Full-service event management for weddings, corporate gatherings, and brand experiences.",
-                  "image": "/images/banner.png",
+                  "image": "/images/banner.webp",
                   "image_alt": "Showfinity luxury event celebration"
                 },
                 {
                   "eyebrow": "Nights That",
                   "title": "Shape Elegant Gatherings",
                   "description": "Full-service event styling for dinners, receptions, and private brand evenings.",
-                  "image": "/images/banner1.png",
+                  "image": "/images/banner1.webp",
                   "image_alt": "Showfinity elegant evening gathering"
                 },
                 {
                   "eyebrow": "Shows That",
                   "title": "Design Signature Evenings",
                   "description": "Full-service event production for concerts, live launches, and private celebrations.",
-                  "image": "/images/banner2.png",
+                  "image": "/images/banner2.webp",
                   "image_alt": "Showfinity stage and live event"
                 }
               ]
@@ -346,14 +713,26 @@
               "title_highlight": "Extraordinary Events",
               "description": "Showfinity Event Management is a creative event company specializing in planning, production and execution of memorable events. From grand weddings to high-energy shows, corporate events and brand experiences, we bring your vision to life with creativity, precision and passion.",
               "highlights": [
-                { "icon": "gem", "title": "Creative Concepts" },
-                { "icon": "users", "title": "Expert Team" },
-                { "icon": "settings", "title": "Seamless Execution" },
-                { "icon": "handshake", "title": "Unforgettable Experiences" }
+                {
+                  "icon": "gem",
+                  "title": "Creative Concepts"
+                },
+                {
+                  "icon": "users",
+                  "title": "Expert Team"
+                },
+                {
+                  "icon": "settings",
+                  "title": "Seamless Execution"
+                },
+                {
+                  "icon": "handshake",
+                  "title": "Unforgettable Experiences"
+                }
               ],
-              "image": "/images/about-2.jpg",
+              "image": "/images/about-2.webp",
               "image_alt": "Concert stage with lights and seated guests",
-              "image_secondary": "/images/svc-wedding.jpg",
+              "image_secondary": "/images/svc-wedding.webp",
               "image_secondary_alt": "Floral wedding stage setup",
               "button_text": "About More",
               "button_href": "/services"
@@ -378,7 +757,72 @@
                     "On the day she stays close to the floor so a last change still looks like it was always part of the plan."
                   ],
                   "image": "/team/2.webp",
-                  "image_alt": "Amelia Brooks"
+                  "image_alt": "Amelia Brooks",
+                  "plan_text": "Plan Your Event",
+                  "plan_href": "/quote",
+                  "expertise_title": "Areas of Expertise",
+                  "skills_title": "Professional Skills",
+                  "skills_note": "Illustrative skill levels",
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@xyz.com",
+                  "meet_label": "Meet Our Expert",
+                  "headline": "Leads the creative direction for premium events, turning ideas into immersive, beautifully executed experiences.",
+                  "approach_image": "/images/event-4.webp",
+                  "approach_image_alt": "Reception tables with flowers",
+                  "expertise": [
+                    {
+                      "icon": "idea",
+                      "title": "Creative Concept",
+                      "text": "Developing original, on-brand event ideas and themes."
+                    },
+                    {
+                      "icon": "flower",
+                      "title": "Event Styling",
+                      "text": "Curating cohesive aesthetics, from decor to ambiance."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Experience Design",
+                      "text": "Designing seamless, engaging guest journeys."
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Visual Storytelling",
+                      "text": "Bringing event narratives to life through design and detail."
+                    }
+                  ],
+                  "approach": [
+                    "Amelia believes the best events start with a clear story and a deep understanding of people.",
+                    "She takes a collaborative, thoughtful approach, listening closely, exploring bold ideas, and refining every detail."
+                  ],
+                  "skills": [
+                    {
+                      "name": "Creative Direction",
+                      "value": 95
+                    },
+                    {
+                      "name": "Project Management",
+                      "value": 88
+                    },
+                    {
+                      "name": "Event Design",
+                      "value": 90
+                    },
+                    {
+                      "name": "Client Communication",
+                      "value": 94
+                    },
+                    {
+                      "name": "Team Leadership",
+                      "value": 92
+                    },
+                    {
+                      "name": "Visual Storytelling",
+                      "value": 96
+                    }
+                  ],
+                  "approach_title": "Her Approach"
                 },
                 {
                   "slug": "noah-patel",
@@ -391,7 +835,72 @@
                     "From doors open to the last cue, he stays with the show and keeps the room on time."
                   ],
                   "image": "/team/1.webp",
-                  "image_alt": "Noah Patel"
+                  "image_alt": "Noah Patel",
+                  "plan_text": "Plan Your Event",
+                  "plan_href": "/quote",
+                  "expertise_title": "Areas of Expertise",
+                  "skills_title": "Professional Skills",
+                  "skills_note": "Illustrative skill levels",
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@xyz.com",
+                  "meet_label": "Meet Our Expert",
+                  "headline": "Keeps stage, sound, and timing on one plan so the night stays sharp once the doors open.",
+                  "approach_image": "/images/event-3.webp",
+                  "approach_image_alt": "Concert stage lights",
+                  "expertise": [
+                    {
+                      "icon": "layers",
+                      "title": "Show Production",
+                      "text": "Building the stage, sound, and cue plan before load-in."
+                    },
+                    {
+                      "icon": "idea",
+                      "title": "Run of Show",
+                      "text": "Writing one timeline the crew and the venue can follow."
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Cue Calling",
+                      "text": "Keeping lights, sound, and the floor on the same beat."
+                    },
+                    {
+                      "icon": "flower",
+                      "title": "Room Flow",
+                      "text": "Clear paths from the door to the seats and the stage."
+                    }
+                  ],
+                  "approach": [
+                    "Noah starts with the room and the clock. If the path and the cues are clear, the show feels easy.",
+                    "He stays with the floor from doors to the last cue, so a late change does not push the night."
+                  ],
+                  "skills": [
+                    {
+                      "name": "Production Planning",
+                      "value": 96
+                    },
+                    {
+                      "name": "Stage Management",
+                      "value": 93
+                    },
+                    {
+                      "name": "Cue Timing",
+                      "value": 94
+                    },
+                    {
+                      "name": "Vendor Briefing",
+                      "value": 90
+                    },
+                    {
+                      "name": "Crowd Flow",
+                      "value": 88
+                    },
+                    {
+                      "name": "Live Problem Solving",
+                      "value": 92
+                    }
+                  ],
+                  "approach_title": "His Approach"
                 },
                 {
                   "slug": "arjun-mehta",
@@ -404,17 +913,390 @@
                     "During setup he stays until the last table matches the plan the host approved."
                   ],
                   "image": "/team/3.webp",
-                  "image_alt": "Arjun Mehta"
+                  "image_alt": "Arjun Mehta",
+                  "plan_text": "Plan Your Event",
+                  "plan_href": "/quote",
+                  "expertise_title": "Areas of Expertise",
+                  "skills_title": "Professional Skills",
+                  "skills_note": "Illustrative skill levels",
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@xyz.com",
+                  "meet_label": "Meet Our Expert",
+                  "headline": "Turns florals, tables, and light into one picture guests can feel as they walk in.",
+                  "approach_image": "/images/svc-wedding.webp",
+                  "approach_image_alt": "Floral wedding setup",
+                  "expertise": [
+                    {
+                      "icon": "flower",
+                      "title": "Floral Design",
+                      "text": "Building arrangements that match the room and the story."
+                    },
+                    {
+                      "icon": "idea",
+                      "title": "Table Styling",
+                      "text": "Setting linens, light, and place settings as one picture."
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Sightlines",
+                      "text": "Checking the design still works when the room is full."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Install",
+                      "text": "Staying through setup until the last table matches the plan."
+                    }
+                  ],
+                  "approach": [
+                    "Arjun treats the room as one composition. Flowers, tables, and light have to agree.",
+                    "He walks the guest path before doors so the design reads clearly from the entrance."
+                  ],
+                  "skills": [
+                    {
+                      "name": "Floral Design",
+                      "value": 96
+                    },
+                    {
+                      "name": "Table Styling",
+                      "value": 94
+                    },
+                    {
+                      "name": "Lighting",
+                      "value": 90
+                    },
+                    {
+                      "name": "Space Planning",
+                      "value": 91
+                    },
+                    {
+                      "name": "Install Management",
+                      "value": 89
+                    },
+                    {
+                      "name": "Detail Review",
+                      "value": 95
+                    }
+                  ],
+                  "approach_title": "His Approach"
+                }
+              ]
+            },
+            "partners": {
+              "id": "partners",
+              "eyebrow": "Together We Create Excellence",
+              "title": "Our",
+              "title_accent": "Partners",
+              "description": "Collaborating with trusted brands to bring extraordinary experiences to life.",
+              "cta_text": "Interested in partnering with us?",
+              "cta_button": "Become a Partner",
+              "cta_href": "/contact",
+              "items": [
+                {
+                  "name": "Taj",
+                  "role": "Hotels",
+                  "image": "/partners/taj-logo.webp",
+                  "image_alt": "Taj logo"
+                },
+                {
+                  "name": "The Leela",
+                  "role": "Hotels",
+                  "image": "/partners/leela-logo.webp",
+                  "image_alt": "The Leela logo"
+                },
+                {
+                  "name": "ITC",
+                  "role": "Hotels",
+                  "image": "/partners/itc-logo.webp",
+                  "image_alt": "ITC logo"
+                },
+                {
+                  "name": "Hyatt",
+                  "role": "Hotels",
+                  "image": "/partners/hyatt-logo.webp",
+                  "image_alt": "Hyatt logo"
+                },
+                {
+                  "name": "Novotel",
+                  "role": "Hotels",
+                  "image": "/partners/novotel-logo.webp",
+                  "image_alt": "Novotel logo"
+                },
+                {
+                  "name": "Courtyard",
+                  "role": "Hotels",
+                  "image": "/partners/courtyard-logo.webp",
+                  "image_alt": "Courtyard logo"
+                },
+                {
+                  "name": "JBL",
+                  "role": "Audio",
+                  "image": "/partners/jbl-logo.webp",
+                  "image_alt": "JBL logo"
+                },
+                {
+                  "name": "Wizcraft",
+                  "role": "Production",
+                  "image": "/partners/wizcraft-logo.webp",
+                  "image_alt": "Wizcraft logo"
+                },
+                {
+                  "name": "Showcraft",
+                  "role": "Production",
+                  "image": "/partners/showcraft-logo.webp",
+                  "image_alt": "Showcraft logo"
+                },
+                {
+                  "name": "Shreeji",
+                  "role": "Events",
+                  "image": "/partners/shreeji-logo.webp",
+                  "image_alt": "Shreeji logo"
+                },
+                {
+                  "name": "Prestige",
+                  "role": "Events",
+                  "image": "/partners/prestige-logo.webp",
+                  "image_alt": "Prestige logo"
+                },
+                {
+                  "name": "Dzine",
+                  "role": "Design",
+                  "image": "/partners/dzine-logo.webp",
+                  "image_alt": "Dzine logo"
+                }
+              ]
+            },
+            "sitemap": {
+              "id": "sitemap",
+              "title": "Explore Our Website",
+              "description": "Find everything you need in one place.",
+              "fallback_group": "Company",
+              "groups": [
+                {
+                  "title": "Company",
+                  "icon": "building",
+                  "match": [
+                    "/",
+                    "/about",
+                    "/mission",
+                    "/vision",
+                    "/why-choose-us",
+                    "/team",
+                    "/partners"
+                  ]
+                },
+                {
+                  "title": "Our Services",
+                  "icon": "calendar",
+                  "from": "services",
+                  "match": [
+                    "/services"
+                  ]
+                },
+                {
+                  "title": "Events & Resources",
+                  "icon": "ticket",
+                  "match": [
+                    "/events",
+                    "/gallery",
+                    "/blog",
+                    "/testimonials",
+                    "/faq",
+                    "/sitemap"
+                  ]
+                },
+                {
+                  "title": "Contact & Legal",
+                  "icon": "scale",
+                  "match": [
+                    "/contact",
+                    "/quote",
+                    "/privacy-policy",
+                    "/refund-policy",
+                    "/disclaimer",
+                    "/terms-and-conditions"
+                  ]
+                }
+              ]
+            },
+            "mission": {
+              "id": "mission",
+              "eyebrow": "Our Mission",
+              "title": "Events That Feel",
+              "title_accent": "Personal",
+              "description": "Showfinity exists to turn a host's idea into a night guests remember. We plan with care, design with intention, and stay on the floor until the last cue.",
+              "image": "/images/gal-5.webp",
+              "image_alt": "Couple holding hands at a wedding",
+              "statement": "Every event should feel considered, calm, and unmistakably yours.",
+              "points": [
+                {
+                  "icon": "heart",
+                  "title": "Care for the Host",
+                  "text": "We listen first, then shape the plan around the people, the room, and the feeling you want."
+                },
+                {
+                  "icon": "spark",
+                  "title": "A Clear Concept",
+                  "text": "Décor, light, and timing point at one idea so the room reads as a single experience."
+                },
+                {
+                  "icon": "clock",
+                  "title": "Calm on the Day",
+                  "text": "One team keeps vendors, guests, and cues on the same timeline from doors open to the close."
+                }
+              ],
+              "button_text": "Get a Quote",
+              "button_href": "/quote"
+            },
+            "vision": {
+              "id": "vision",
+              "eyebrow": "Our Vision",
+              "title": "Nights People",
+              "title_accent": "Talk About",
+              "description": "We see Showfinity as the team hosts call when the room has to feel considered. The goal is a celebration that looks effortless because the plan was never left to chance.",
+              "image": "/images/banner.webp",
+              "image_alt": "Evening wedding mandap with floral décor and candlelit tables",
+              "statement": "A room should feel ready before the first guest walks in.",
+              "points": [
+                {
+                  "icon": "heart",
+                  "title": "Hosts at Ease",
+                  "text": "The people who invite everyone should spend the night with their guests, not chasing the next cue."
+                },
+                {
+                  "icon": "spark",
+                  "title": "Rooms With a Point of View",
+                  "text": "Light, tables, and flow should agree, so the event looks like one idea from the door to the stage."
+                },
+                {
+                  "icon": "clock",
+                  "title": "A Standard That Holds",
+                  "text": "Weddings, shows, and summits get the same care for timing, so the night stays calm at any scale."
+                }
+              ],
+              "button_text": "Get a Quote",
+              "button_href": "/quote"
+            },
+            "why": {
+              "id": "why",
+              "eyebrow": "Why Choose Us",
+              "title": "Creating Events,",
+              "title_accent": "Delivering Excellence",
+              "description": "We turn your ideas into flawlessly executed events with creativity, precision, and passion.",
+              "image": "/images/why.webp",
+              "image_alt": "Couple holding a wedding bouquet",
+              "points": [
+                {
+                  "icon": "gem",
+                  "title": "Creative Concepts",
+                  "text": "Unique and customized ideas for every occasion."
+                },
+                {
+                  "icon": "users",
+                  "title": "Expert Team",
+                  "text": "A dedicated and experienced team at your service."
+                },
+                {
+                  "icon": "settings",
+                  "title": "End-to-End Management",
+                  "text": "We handle everything from planning to execution."
+                },
+                {
+                  "icon": "badge",
+                  "title": "Quality & Reliability",
+                  "text": "On-time, seamless, and hassle-free events."
+                },
+                {
+                  "icon": "coins",
+                  "title": "Cost-Effective",
+                  "text": "Premium event experiences within your budget."
+                },
+                {
+                  "icon": "heart",
+                  "title": "Client-Centric Approach",
+                  "text": "Your vision, our priority."
+                }
+              ],
+              "promise_label": "Our Promise",
+              "promise": [
+                {
+                  "icon": "handshake",
+                  "title": "Transparency",
+                  "text": "Clear communication at every step."
+                },
+                {
+                  "icon": "calendar",
+                  "title": "On-Time Delivery",
+                  "text": "Events as planned, without delays."
+                },
+                {
+                  "icon": "award",
+                  "title": "Excellence",
+                  "text": "High standards in every detail."
+                },
+                {
+                  "icon": "leaf",
+                  "title": "Stress-Free Experience",
+                  "text": "We take care of everything, so you can enjoy the moment."
+                }
+              ]
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "FAQ",
+              "title": "Questions Hosts",
+              "title_accent": "Ask First",
+              "description": "A few answers before the first call. If yours is not here, send a note and we will reply.",
+              "items": [
+                {
+                  "question": "How early should we book?",
+                  "answer": "Popular dates fill first. Six to twelve months is comfortable for a wedding. Corporate nights and launches can often start closer, once the room and the date are clear."
+                },
+                {
+                  "question": "Do you work outside New York?",
+                  "answer": "Yes. We plan in the city and travel for celebrations and shows when the timeline and the venue are confirmed."
+                },
+                {
+                  "question": "Can you take the full event, or only part of it?",
+                  "answer": "Both. Some hosts want planning through the last cue. Others already have a venue and need production, design, or day-of hosting."
+                },
+                {
+                  "question": "How does pricing work?",
+                  "answer": "The quote follows the date, the guest count, and how much of the night we run. We send a clear plan before anything is booked."
+                },
+                {
+                  "question": "Who is with us on the day?",
+                  "answer": "A producer stays on the floor from setup through the last cue, so vendors and family have one person to ask."
                 }
               ]
             },
             "statistics": {
               "id": "statistics",
               "items": [
-                { "icon": "calendar", "value": 500, "suffix": "+", "label": "Events Managed" },
-                { "icon": "users", "value": 100, "suffix": "+", "label": "Happy Clients" },
-                { "icon": "award", "value": 10, "suffix": "+", "label": "Years of Experience" },
-                { "icon": "trophy", "value": 20, "suffix": "+", "label": "Event Categories" }
+                {
+                  "icon": "calendar",
+                  "value": 500,
+                  "suffix": "+",
+                  "label": "Events Managed"
+                },
+                {
+                  "icon": "users",
+                  "value": 100,
+                  "suffix": "+",
+                  "label": "Happy Clients"
+                },
+                {
+                  "icon": "award",
+                  "value": 10,
+                  "suffix": "+",
+                  "label": "Years of Experience"
+                },
+                {
+                  "icon": "trophy",
+                  "value": 20,
+                  "suffix": "+",
+                  "label": "Event Categories"
+                }
               ]
             },
             "services": {
@@ -425,90 +1307,397 @@
               "read_more": "Read more",
               "read_less": "Read less",
               "view_details": "View details",
+              "detail_label": "Our Service",
+              "help_title": "Need Help?",
+              "help_text": "Talk to our event team and we will help you shape the plan.",
+              "help_button": "Contact Us",
+              "help_href": "/contact",
+              "cta_button": "Get a Quote",
+              "cta_href": "/quote",
               "items": [
                 {
                   "slug": "wedding-planning",
                   "title": "Wedding Planning",
                   "text": "Ceremonies, décor, and timelines shaped around your story.",
-                  "detail": "We plan the ceremony flow, guest seating, décor, and vendor timing so the day stays calm from the first look to the last dance.",
+                  "detail": "We plan the ceremony flow, guest seating, décor, and vendor timing so the day stays calm from the first look to the last dance. Family moments, the first look, and the reception all sit on one timeline, so you can stay with your guests instead of managing the room.",
                   "body": [
                     "A wedding day holds more moving parts than a couple should have to track. We start with the ceremony, the room, and the people who matter, then build a timeline everyone can follow.",
                     "Décor, seating, and vendor calls sit on one plan. Rehearsal cues, family moments, and the last dance are timed so the room stays warm and the day stays on course.",
                     "On the day, one producer stays with you. Guests are seated, vendors are briefed, and the next cue is already waiting."
                   ],
                   "icon": "rings",
-                  "image": "/images/svc-wedding.jpg",
-                  "image_alt": "Decorated wedding aisle"
+                  "image": "/services/wedding-planning.webp",
+                  "image_alt": "Decorated wedding aisle",
+                  "highlights": [
+                    {
+                      "icon": "flower",
+                      "title": "Elegant Decor"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Guest Management"
+                    },
+                    {
+                      "icon": "calendar",
+                      "title": "Vendor Coordination"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "End-to-End Planning"
+                    }
+                  ],
+                  "included_title": "What's Included?",
+                  "included": [
+                    "Venue Selection & Setup",
+                    "Theme & Decor Planning",
+                    "Catering Coordination",
+                    "Entertainment & Media",
+                    "Guest Hospitality",
+                    "On-Ground Management"
+                  ],
+                  "gallery_title": "Our Wedding Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-wedding.webp",
+                      "image_alt": "Wedding gallery 1"
+                    },
+                    {
+                      "image": "/images/gal-5.webp",
+                      "image_alt": "Wedding gallery 2"
+                    },
+                    {
+                      "image": "/images/event-4.webp",
+                      "image_alt": "Wedding gallery 3"
+                    },
+                    {
+                      "image": "/images/gal-2.webp",
+                      "image_alt": "Wedding gallery 4"
+                    }
+                  ],
+                  "aside_image": "/images/event-4.webp",
+                  "aside_image_alt": "Reception table with flowers",
+                  "cta_title": "Planning Your Dream Wedding?",
+                  "cta_text": "Tell us the date and the feeling you want. We will shape the day around it."
                 },
                 {
                   "slug": "corporate-events",
                   "title": "Corporate Events",
                   "text": "Summits, dinners, and brand meetings run with quiet precision.",
-                  "detail": "Agendas, staging, and guest movement are mapped in advance so speakers, clients, and teams stay on schedule.",
+                  "detail": "Agendas, staging, and guest movement are mapped in advance so speakers, clients, and teams stay on schedule. Breaks, screens, and meals are sequenced before the doors open, so a late start in one session does not push the rest of the day.",
                   "body": [
                     "Corporate rooms need a clear agenda and a quiet room. We map seating, staging, and breaks before the first guest arrives.",
                     "Speakers, screens, and catering are sequenced so the program feels sharp without feeling stiff.",
                     "A floor lead watches the clock and the room, so a late speaker or a full break does not throw the rest of the day."
                   ],
                   "icon": "briefcase",
-                  "image": "/images/svc-corporate.jpg",
-                  "image_alt": "Conference stage and seating"
+                  "image": "/services/corporateevents.webp",
+                  "image_alt": "Conference stage and seating",
+                  "highlights": [
+                    {
+                      "icon": "users",
+                      "title": "Guest Flow"
+                    },
+                    {
+                      "icon": "calendar",
+                      "title": "Agenda Timing"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Stage Support"
+                    },
+                    {
+                      "icon": "flower",
+                      "title": "Room Styling"
+                    }
+                  ],
+                  "included_title": "What's Included?",
+                  "included": [
+                    "Agenda Planning",
+                    "Stage and Screens",
+                    "Seating Plans",
+                    "Speaker Support",
+                    "Meal Timing",
+                    "Floor Hosting"
+                  ],
+                  "gallery_title": "Corporate Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-corporate.webp",
+                      "image_alt": "Corporate gallery 1"
+                    },
+                    {
+                      "image": "/images/event-2.webp",
+                      "image_alt": "Corporate gallery 2"
+                    },
+                    {
+                      "image": "/images/gal-1.webp",
+                      "image_alt": "Corporate gallery 3"
+                    },
+                    {
+                      "image": "/images/about-2.webp",
+                      "image_alt": "Corporate gallery 4"
+                    }
+                  ],
+                  "aside_image": "/images/event-2.webp",
+                  "aside_image_alt": "Ballroom prepared for a summit",
+                  "cta_title": "Planning Your Next Summit?",
+                  "cta_text": "Share the room and the agenda. We will keep the day on time."
                 },
                 {
                   "slug": "concerts-live-shows",
                   "title": "Concerts & Live Shows",
                   "text": "Stages, sound, and crowd flow for nights that stay with people.",
-                  "detail": "We handle stage layout, cue timing, and audience flow so the show feels sharp from doors open to the final encore.",
+                  "detail": "We handle stage layout, cue timing, and audience flow so the show feels sharp from doors open to the final encore. Sound checks, crowd lanes, and the encore are written into one run of show, and a floor lead stays with the venue until the last bow.",
                   "body": [
                     "A live night depends on the stage, the sound, and how people move. We plan doors, cues, and the encore before the lights go down.",
                     "Artists, crew, and house staff share one run of show so changes stay small and the room stays under control.",
                     "From the first song to the last bow, the floor team keeps the crowd moving and the stage on time."
                   ],
                   "icon": "music",
-                  "image": "/images/svc-concert.jpg",
-                  "image_alt": "Concert crowd and stage lights"
+                  "image": "/services/concert.webp",
+                  "image_alt": "Concert crowd and stage lights",
+                  "highlights": [
+                    {
+                      "icon": "bell",
+                      "title": "Stage Cues"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Crowd Flow"
+                    },
+                    {
+                      "icon": "calendar",
+                      "title": "Show Timing"
+                    },
+                    {
+                      "icon": "flower",
+                      "title": "Light Design"
+                    }
+                  ],
+                  "included_title": "What's Included?",
+                  "included": [
+                    "Stage Layout",
+                    "Cue Sheet",
+                    "Sound Checks",
+                    "Crowd Lanes",
+                    "Artist Timing",
+                    "Floor Team"
+                  ],
+                  "gallery_title": "Show Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-concert.webp",
+                      "image_alt": "Show gallery 1"
+                    },
+                    {
+                      "image": "/images/event-3.webp",
+                      "image_alt": "Show gallery 2"
+                    },
+                    {
+                      "image": "/images/gal-3.webp",
+                      "image_alt": "Show gallery 3"
+                    },
+                    {
+                      "image": "/images/banner2.webp",
+                      "image_alt": "Show gallery 4"
+                    }
+                  ],
+                  "aside_image": "/images/event-3.webp",
+                  "aside_image_alt": "Concert stage lights",
+                  "cta_title": "Planning a Live Night?",
+                  "cta_text": "Tell us the venue and the set. We will build the run of show."
                 },
                 {
                   "slug": "exhibitions-trade-shows",
                   "title": "Exhibitions & Trade Shows",
                   "text": "Booths and halls designed so visitors find the story quickly.",
-                  "detail": "Floor plans, displays, and staff briefing are set so visitors understand the offer without getting lost in the hall.",
+                  "detail": "Floor plans, displays, and staff briefing are set so visitors understand the offer without getting lost in the hall. Build, open hours, and strike stay on one schedule, so the stand looks ready from the first visitor to the last.",
                   "body": [
                     "A hall only works when visitors can find the story. We set the floor, the booth, and the path between them.",
                     "Displays, staff briefing, and demo timing are written down so every shift tells the same offer.",
                     "We stay on site for build, open hours, and strike, so the stand looks ready from the first visitor to the last."
                   ],
                   "icon": "gallery",
-                  "image": "/images/svc-expo.jpg",
-                  "image_alt": "Exhibition hall display"
+                  "image": "/services/trade.webp",
+                  "image_alt": "Exhibition hall display",
+                  "highlights": [
+                    {
+                      "icon": "flower",
+                      "title": "Booth Design"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Visitor Flow"
+                    },
+                    {
+                      "icon": "calendar",
+                      "title": "Build Schedule"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "On-Site Team"
+                    }
+                  ],
+                  "included_title": "What's Included?",
+                  "included": [
+                    "Floor Plan",
+                    "Booth Styling",
+                    "Staff Briefing",
+                    "Demo Timing",
+                    "Open Hours",
+                    "Strike Plan"
+                  ],
+                  "gallery_title": "Exhibition Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-expo.webp",
+                      "image_alt": "Exhibition gallery 1"
+                    },
+                    {
+                      "image": "/images/gal-1.webp",
+                      "image_alt": "Exhibition gallery 2"
+                    },
+                    {
+                      "image": "/images/event-2.webp",
+                      "image_alt": "Exhibition gallery 3"
+                    },
+                    {
+                      "image": "/images/svc-brand.webp",
+                      "image_alt": "Exhibition gallery 4"
+                    }
+                  ],
+                  "aside_image": "/images/gal-1.webp",
+                  "aside_image_alt": "Styled event lounge",
+                  "cta_title": "Planning Your Next Stand?",
+                  "cta_text": "Share the hall and the story. We will make the booth easy to find."
                 },
                 {
                   "slug": "brand-launches",
                   "title": "Brand Launches",
                   "text": "Reveal moments built to feel sharp, memorable, and on-brand.",
-                  "detail": "The reveal, the room, and the run of show are built around one clear moment so the brand lands the way you planned.",
+                  "detail": "The reveal, the room, and the run of show are built around one clear moment so the brand lands the way you planned. Guests, press, and product each have a place, and the lighting cue lands with the walk-on so the room knows exactly where to look.",
                   "body": [
                     "A launch needs one moment people remember. We build the room, the reveal, and the run of show around that beat.",
                     "Guests, press, and product all have a place. Lighting and cues land together so the brand is the focus.",
                     "After the reveal, the room stays hosted: photos, conversations, and the close all sit on the same plan."
                   ],
                   "icon": "rocket",
-                  "image": "/images/svc-brand.jpg",
-                  "image_alt": "Product reveal setup"
+                  "image": "/services/brand.webp",
+                  "image_alt": "Product reveal setup",
+                  "highlights": [
+                    {
+                      "icon": "bell",
+                      "title": "Reveal Moment"
+                    },
+                    {
+                      "icon": "flower",
+                      "title": "Room Design"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Guest Hosting"
+                    },
+                    {
+                      "icon": "calendar",
+                      "title": "Cue Timing"
+                    }
+                  ],
+                  "included_title": "What's Included?",
+                  "included": [
+                    "Reveal Plan",
+                    "Lighting Cues",
+                    "Press Flow",
+                    "Product Placement",
+                    "Photo Moments",
+                    "Close of Night"
+                  ],
+                  "gallery_title": "Launch Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-brand.webp",
+                      "image_alt": "Launch gallery 1"
+                    },
+                    {
+                      "image": "/images/gal-3.webp",
+                      "image_alt": "Launch gallery 2"
+                    },
+                    {
+                      "image": "/images/event-3.webp",
+                      "image_alt": "Launch gallery 3"
+                    },
+                    {
+                      "image": "/images/banner.webp",
+                      "image_alt": "Launch gallery 4"
+                    }
+                  ],
+                  "aside_image": "/images/gal-3.webp",
+                  "aside_image_alt": "Evening stage setup",
+                  "cta_title": "Planning a Reveal?",
+                  "cta_text": "One clear moment is enough. We will build the room around it."
                 },
                 {
                   "slug": "celebrity-management",
                   "title": "Celebrity Management",
                   "text": "Appearances coordinated so the room stays calm and on cue.",
-                  "detail": "Arrivals, stage time, and guest interaction are coordinated so the appearance stays smooth for the artist and the room.",
+                  "detail": "Arrivals, stage time, and guest interaction are coordinated so the appearance stays smooth for the artist and the room. Holding time, photos, and the handoff back to the show are briefed in advance, so the cue stays calm when the doors open.",
                   "body": [
                     "An appearance only feels easy when the arrival, the stage, and the exit are already planned.",
                     "We coordinate timing with the artist team and the venue so the room stays calm and the cue stays clear.",
                     "Guest interaction, photos, and the handoff back to the show are briefed in advance."
                   ],
                   "icon": "star",
-                  "image": "/images/svc-celebrity.jpg",
-                  "image_alt": "Stage appearance under spotlights"
+                  "image": "/services/celebrity.webp",
+                  "image_alt": "Stage appearance under spotlights",
+                  "highlights": [
+                    {
+                      "icon": "users",
+                      "title": "Arrival Plan"
+                    },
+                    {
+                      "icon": "calendar",
+                      "title": "Stage Time"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Cue Handoff"
+                    },
+                    {
+                      "icon": "flower",
+                      "title": "Room Ready"
+                    }
+                  ],
+                  "included_title": "What's Included?",
+                  "included": [
+                    "Arrival Timing",
+                    "Holding Area",
+                    "Stage Cue",
+                    "Guest Interaction",
+                    "Photo Window",
+                    "Exit Plan"
+                  ],
+                  "gallery_title": "Appearance Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-celebrity.webp",
+                      "image_alt": "Appearance gallery 1"
+                    },
+                    {
+                      "image": "/images/event-3.webp",
+                      "image_alt": "Appearance gallery 2"
+                    },
+                    {
+                      "image": "/images/about-2.webp",
+                      "image_alt": "Appearance gallery 3"
+                    },
+                    {
+                      "image": "/images/gal-4.webp",
+                      "image_alt": "Appearance gallery 4"
+                    }
+                  ],
+                  "aside_image": "/images/about-2.webp",
+                  "aside_image_alt": "Stage with seated guests",
+                  "cta_title": "Planning an Appearance?",
+                  "cta_text": "Share the call time and the room. We will keep the cue calm."
                 }
               ],
               "button_text": "More Services",
@@ -522,6 +1711,21 @@
               "description": "From intimate celebrations to large-scale productions, we plan and deliver events shaped around every occasion.",
               "button_text": "Explore All Events",
               "button_href": "/events",
+              "details_title": "Event Details",
+              "date_label": "Event Date",
+              "location_label": "Event Location",
+              "type_label": "Event Type",
+              "guests_label": "Guests",
+              "price_label": "Starting From",
+              "book_text": "Book This Event",
+              "book_href": "/quote",
+              "brochure_text": "Download Brochure",
+              "brochure_href": "/brochure/showfinity-event-brochure.pdf",
+              "related_title": "Related Events",
+              "view_details": "View Details",
+              "enquiry_title": "Quick Enquiry",
+              "enquiry_button": "Send Enquiry",
+              "enquiry_success": "Thank you. This demo form does not send data yet.",
               "items": [
                 {
                   "slug": "weddings",
@@ -537,8 +1741,111 @@
                   ],
                   "category": "Wedding",
                   "icon": "rings",
-                  "image": "/images/event-1.jpg",
-                  "image_alt": "Outdoor evening celebration with string lights"
+                  "image": "/images/event-1.webp",
+                  "image_alt": "Outdoor evening celebration with string lights",
+                  "overview_title": "Event Overview",
+                  "overview": "A garden wedding planned around ceremony seating, a reception dinner, and a dance floor that opens after the toasts. The room stays warm, and the couple stays with their guests.",
+                  "features": [
+                    {
+                      "icon": "gem",
+                      "title": "Premium Decor"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Guest Management"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Catering Services"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Photography & Media"
+                    }
+                  ],
+                  "event_type": "Wedding Celebration",
+                  "guests": "300+",
+                  "price": "₹5,00,000",
+                  "highlights_title": "Event Highlights",
+                  "highlights": [
+                    {
+                      "icon": "gem",
+                      "title": "Theme Decor"
+                    },
+                    {
+                      "icon": "music",
+                      "title": "Live Entertainment"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Gourmet Catering"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Professional Photography"
+                    },
+                    {
+                      "icon": "spark",
+                      "title": "Complete Event Management"
+                    }
+                  ],
+                  "gallery_title": "Event Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-wedding.webp",
+                      "image_alt": "Wedding 1"
+                    },
+                    {
+                      "image": "/images/gal-5.webp",
+                      "image_alt": "Wedding 2"
+                    },
+                    {
+                      "image": "/images/event-4.webp",
+                      "image_alt": "Wedding 3"
+                    },
+                    {
+                      "image": "/images/gal-2.webp",
+                      "image_alt": "Wedding 4"
+                    }
+                  ],
+                  "schedule_title": "Event Schedule",
+                  "schedule": [
+                    {
+                      "time": "04:00 PM",
+                      "title": "Guest Arrival & Welcome"
+                    },
+                    {
+                      "time": "05:00 PM",
+                      "title": "Wedding Ceremony"
+                    },
+                    {
+                      "time": "07:00 PM",
+                      "title": "Dinner & Cultural Performances"
+                    },
+                    {
+                      "time": "09:00 PM",
+                      "title": "Reception & Celebrations"
+                    }
+                  ],
+                  "faq_title": "Frequently Asked Questions",
+                  "faqs": [
+                    {
+                      "question": "Can you customize the wedding theme?",
+                      "answer": "Yes. Decor, seating, and the run of show are shaped around the couple and the room."
+                    },
+                    {
+                      "question": "Do you handle vendor coordination?",
+                      "answer": "Yes. Vendors share one timeline, and a producer stays on the floor."
+                    },
+                    {
+                      "question": "Is catering included in the package?",
+                      "answer": "Catering can sit inside the plan or stay with your own kitchen. We coordinate either way."
+                    },
+                    {
+                      "question": "Can you manage destination weddings?",
+                      "answer": "Yes, once the date and the venue are confirmed."
+                    }
+                  ]
                 },
                 {
                   "slug": "live-shows-concerts",
@@ -554,8 +1861,103 @@
                   ],
                   "category": "Entertainment",
                   "icon": "music",
-                  "image": "/images/event-3.jpg",
-                  "image_alt": "Performer on a lit concert stage"
+                  "image": "/images/event-3.webp",
+                  "image_alt": "Performer on a lit concert stage",
+                  "overview_title": "Event Overview",
+                  "overview": "An arena night built around doors, a support set, and a headline with room for an encore. Crowd lanes and stage cues stay on one run of show.",
+                  "features": [
+                    {
+                      "icon": "music",
+                      "title": "Stage Cues"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Crowd Flow"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Sound Checks"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Show Media"
+                    }
+                  ],
+                  "event_type": "Live Concert",
+                  "guests": "2,000+",
+                  "price": "₹8,00,000",
+                  "highlights_title": "Event Highlights",
+                  "highlights": [
+                    {
+                      "icon": "music",
+                      "title": "Live Set"
+                    },
+                    {
+                      "icon": "spark",
+                      "title": "Light Design"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Crowd Lanes"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Artist Timing"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Stage Media"
+                    }
+                  ],
+                  "gallery_title": "Event Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/event-3.webp",
+                      "image_alt": "Concert 1"
+                    },
+                    {
+                      "image": "/images/svc-concert.webp",
+                      "image_alt": "Concert 2"
+                    },
+                    {
+                      "image": "/images/gal-3.webp",
+                      "image_alt": "Concert 3"
+                    },
+                    {
+                      "image": "/images/banner2.webp",
+                      "image_alt": "Concert 4"
+                    }
+                  ],
+                  "schedule_title": "Event Schedule",
+                  "schedule": [
+                    {
+                      "time": "06:00 PM",
+                      "title": "Doors Open"
+                    },
+                    {
+                      "time": "07:00 PM",
+                      "title": "Support Set"
+                    },
+                    {
+                      "time": "08:30 PM",
+                      "title": "Headline"
+                    },
+                    {
+                      "time": "10:15 PM",
+                      "title": "Encore & Close"
+                    }
+                  ],
+                  "faq_title": "Frequently Asked Questions",
+                  "faqs": [
+                    {
+                      "question": "Do you manage the stage cues?",
+                      "answer": "Yes. The cue sheet is shared with the venue and the artist team."
+                    },
+                    {
+                      "question": "Can the running order change?",
+                      "answer": "Small changes stay on the same sheet so the room does not lose time."
+                    }
+                  ]
                 },
                 {
                   "slug": "corporate-events",
@@ -571,8 +1973,103 @@
                   ],
                   "category": "Corporate",
                   "icon": "users",
-                  "image": "/images/event-2.jpg",
-                  "image_alt": "Ballroom prepared for a corporate summit"
+                  "image": "/images/event-2.webp",
+                  "image_alt": "Ballroom prepared for a corporate summit",
+                  "overview_title": "Event Overview",
+                  "overview": "A ballroom summit with a morning program and an evening dinner, using one stage and two seating plans so guests are never waiting between sessions.",
+                  "features": [
+                    {
+                      "icon": "users",
+                      "title": "Guest Flow"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Stage Support"
+                    },
+                    {
+                      "icon": "gem",
+                      "title": "Room Styling"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Session Media"
+                    }
+                  ],
+                  "event_type": "Corporate Summit",
+                  "guests": "400+",
+                  "price": "₹6,50,000",
+                  "highlights_title": "Event Highlights",
+                  "highlights": [
+                    {
+                      "icon": "spark",
+                      "title": "Agenda Timing"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Registration"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Meal Service"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Stage Screens"
+                    },
+                    {
+                      "icon": "gem",
+                      "title": "Hosted Dinner"
+                    }
+                  ],
+                  "gallery_title": "Event Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/event-2.webp",
+                      "image_alt": "Summit 1"
+                    },
+                    {
+                      "image": "/images/svc-corporate.webp",
+                      "image_alt": "Summit 2"
+                    },
+                    {
+                      "image": "/images/gal-1.webp",
+                      "image_alt": "Summit 3"
+                    },
+                    {
+                      "image": "/images/about-2.webp",
+                      "image_alt": "Summit 4"
+                    }
+                  ],
+                  "schedule_title": "Event Schedule",
+                  "schedule": [
+                    {
+                      "time": "09:00 AM",
+                      "title": "Registration"
+                    },
+                    {
+                      "time": "10:00 AM",
+                      "title": "Opening Session"
+                    },
+                    {
+                      "time": "01:00 PM",
+                      "title": "Lunch"
+                    },
+                    {
+                      "time": "07:00 PM",
+                      "title": "Dinner"
+                    }
+                  ],
+                  "faq_title": "Frequently Asked Questions",
+                  "faqs": [
+                    {
+                      "question": "Can the agenda change on the day?",
+                      "answer": "Yes. A floor lead watches the clock so one late session does not push dinner."
+                    },
+                    {
+                      "question": "Do you host registration?",
+                      "answer": "Yes. Guests are seated before the first session starts."
+                    }
+                  ]
                 },
                 {
                   "slug": "product-launches",
@@ -588,8 +2085,103 @@
                   ],
                   "category": "Brand",
                   "icon": "rocket",
-                  "image": "/images/svc-brand.jpg",
-                  "image_alt": "Product reveal setup"
+                  "image": "/images/svc-brand.webp",
+                  "image_alt": "Product reveal setup",
+                  "overview_title": "Event Overview",
+                  "overview": "A launch staged around a single reveal, with guests, press, and product facing the same moment. Lighting and the walk-on land together.",
+                  "features": [
+                    {
+                      "icon": "spark",
+                      "title": "Reveal Moment"
+                    },
+                    {
+                      "icon": "gem",
+                      "title": "Room Design"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Guest Hosting"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Press Photos"
+                    }
+                  ],
+                  "event_type": "Brand Launch",
+                  "guests": "250+",
+                  "price": "₹7,50,000",
+                  "highlights_title": "Event Highlights",
+                  "highlights": [
+                    {
+                      "icon": "spark",
+                      "title": "One Reveal"
+                    },
+                    {
+                      "icon": "gem",
+                      "title": "Set Design"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Cue Sheet"
+                    },
+                    {
+                      "icon": "camera",
+                      "title": "Photo Window"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Hosted Close"
+                    }
+                  ],
+                  "gallery_title": "Event Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/svc-brand.webp",
+                      "image_alt": "Launch 1"
+                    },
+                    {
+                      "image": "/images/gal-3.webp",
+                      "image_alt": "Launch 2"
+                    },
+                    {
+                      "image": "/images/event-3.webp",
+                      "image_alt": "Launch 3"
+                    },
+                    {
+                      "image": "/images/banner.webp",
+                      "image_alt": "Launch 4"
+                    }
+                  ],
+                  "schedule_title": "Event Schedule",
+                  "schedule": [
+                    {
+                      "time": "06:00 PM",
+                      "title": "Guest Arrival"
+                    },
+                    {
+                      "time": "07:00 PM",
+                      "title": "Brand Reveal"
+                    },
+                    {
+                      "time": "07:30 PM",
+                      "title": "Demo & Photos"
+                    },
+                    {
+                      "time": "09:00 PM",
+                      "title": "Close"
+                    }
+                  ],
+                  "faq_title": "Frequently Asked Questions",
+                  "faqs": [
+                    {
+                      "question": "Can the reveal stay private until showtime?",
+                      "answer": "Yes. The product stays covered until the cue."
+                    },
+                    {
+                      "question": "Do you host press?",
+                      "answer": "Yes. Press has a marked path and a set photo window."
+                    }
+                  ]
                 },
                 {
                   "slug": "social-events",
@@ -605,8 +2197,103 @@
                   ],
                   "category": "Social",
                   "icon": "glass",
-                  "image": "/images/event-4.jpg",
-                  "image_alt": "Formal dining table with candles and flowers"
+                  "image": "/images/event-4.webp",
+                  "image_alt": "Formal dining table with candles and flowers",
+                  "overview_title": "Event Overview",
+                  "overview": "A seated social dinner with a short program and a long room for conversation. Tables, candles, and a clear aisle keep the evening formal without feeling distant.",
+                  "features": [
+                    {
+                      "icon": "gem",
+                      "title": "Table Design"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Guest Welcome"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Dinner Service"
+                    },
+                    {
+                      "icon": "music",
+                      "title": "Room Music"
+                    }
+                  ],
+                  "event_type": "Social Dinner",
+                  "guests": "180+",
+                  "price": "₹3,50,000",
+                  "highlights_title": "Event Highlights",
+                  "highlights": [
+                    {
+                      "icon": "gem",
+                      "title": "Candlelight Tables"
+                    },
+                    {
+                      "icon": "music",
+                      "title": "Soft Program"
+                    },
+                    {
+                      "icon": "bell",
+                      "title": "Hosted Dinner"
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Guest Seating"
+                    },
+                    {
+                      "icon": "spark",
+                      "title": "Evening Close"
+                    }
+                  ],
+                  "gallery_title": "Event Gallery",
+                  "gallery": [
+                    {
+                      "image": "/images/event-4.webp",
+                      "image_alt": "Dinner 1"
+                    },
+                    {
+                      "image": "/images/gal-2.webp",
+                      "image_alt": "Dinner 2"
+                    },
+                    {
+                      "image": "/images/gal-4.webp",
+                      "image_alt": "Dinner 3"
+                    },
+                    {
+                      "image": "/images/gal-1.webp",
+                      "image_alt": "Dinner 4"
+                    }
+                  ],
+                  "schedule_title": "Event Schedule",
+                  "schedule": [
+                    {
+                      "time": "07:00 PM",
+                      "title": "Arrivals"
+                    },
+                    {
+                      "time": "07:30 PM",
+                      "title": "Welcome Toast"
+                    },
+                    {
+                      "time": "08:00 PM",
+                      "title": "Dinner"
+                    },
+                    {
+                      "time": "10:00 PM",
+                      "title": "Close"
+                    }
+                  ],
+                  "faq_title": "Frequently Asked Questions",
+                  "faqs": [
+                    {
+                      "question": "Can the program stay short?",
+                      "answer": "Yes. The toast is timed so dinner is the center of the night."
+                    },
+                    {
+                      "question": "Do you manage seating?",
+                      "answer": "Yes. Hosts get one plan, and guests find their tables easily."
+                    }
+                  ]
                 }
               ]
             },
@@ -639,36 +2326,96 @@
             },
             "gallery": {
               "id": "gallery",
-              "eyebrow": "Gallery",
-              "title": "Moments We've Created",
+              "eyebrow": "Memories in Every Frame",
+              "title": "Moments We Bring to Life",
               "close_label": "Close gallery",
               "items": [
                 {
-                  "title": "Lounge seating",
-                  "image": "/images/gal-1.jpg",
+                  "title": "Floral mandap",
+                  "category": "Weddings",
+                  "image": "/images/svc-wedding.webp",
+                  "image_alt": "Wedding mandap with flowers"
+                },
+                {
+                  "title": "Ballroom tables",
+                  "category": "Weddings",
+                  "image": "/images/event-4.webp",
+                  "image_alt": "Reception tables with flowers"
+                },
+                {
+                  "title": "Celebration setup",
+                  "category": "Social Events",
+                  "image": "/images/gal-1.webp",
                   "image_alt": "Festive lounge with warm lighting"
                 },
                 {
-                  "title": "Floral aisle",
-                  "image": "/images/gal-2.jpg",
-                  "image_alt": "Reception table with glassware"
+                  "title": "Leadership stage",
+                  "category": "Corporate Events",
+                  "image": "/images/svc-corporate.webp",
+                  "image_alt": "Conference stage and seating"
+                },
+                {
+                  "title": "Show lights",
+                  "category": "Live Shows",
+                  "image": "/images/event-3.webp",
+                  "image_alt": "Concert lights over a crowd",
+                  "featured": true
+                },
+                {
+                  "title": "Brand stage",
+                  "category": "Live Shows",
+                  "image": "/images/svc-brand.webp",
+                  "image_alt": "Brand launch stage"
+                },
+                {
+                  "title": "Garden dinner",
+                  "category": "Social Events",
+                  "image": "/images/gal-4.webp",
+                  "image_alt": "Outdoor tables under string lights"
+                },
+                {
+                  "title": "Candle tables",
+                  "category": "Weddings",
+                  "image": "/images/gal-2.webp",
+                  "image_alt": "Candlelit reception tables"
+                },
+                {
+                  "title": "Trade floor",
+                  "category": "Exhibitions",
+                  "image": "/images/svc-expo.webp",
+                  "image_alt": "Exhibition booth"
                 },
                 {
                   "title": "Stage night",
-                  "image": "/images/gal-3.jpg",
+                  "category": "Live Shows",
+                  "image": "/images/gal-3.webp",
                   "image_alt": "Night event stage"
                 },
                 {
-                  "title": "Candlelight",
-                  "image": "/images/gal-4.jpg",
-                  "image_alt": "String-lit outdoor gathering"
+                  "title": "Ceremony aisle",
+                  "category": "Weddings",
+                  "image": "/images/gal-5.webp",
+                  "image_alt": "Wedding ceremony setting"
                 },
                 {
-                  "title": "Ceremony",
-                  "image": "/images/gal-5.jpg",
-                  "image_alt": "Wedding ceremony setting"
+                  "title": "Evening room",
+                  "category": "Corporate Events",
+                  "image": "/images/event-2.webp",
+                  "image_alt": "Seated evening event"
                 }
-              ]
+              ],
+              "description": "A curated collection of real events — weddings, corporate gatherings, social celebrations and more.",
+              "filters": [
+                "All Photos",
+                "Weddings",
+                "Corporate Events",
+                "Social Events",
+                "Live Shows",
+                "Exhibitions"
+              ],
+              "view_label": "View Image",
+              "load_more": "Load More Photos",
+              "initial_count": 9
             },
             "testimonials": {
               "id": "testimonials",
@@ -680,8 +2427,14 @@
               "review_value": "12k+",
               "review_label": "Review",
               "photos": [
-                { "image": "/images/event-3.jpg", "image_alt": "Guests at a live celebration" },
-                { "image": "/images/gal-1.jpg", "image_alt": "Festive lounge with warm lighting" }
+                {
+                  "image": "/images/event-3.webp",
+                  "image_alt": "Guests at a live celebration"
+                },
+                {
+                  "image": "/images/gal-1.webp",
+                  "image_alt": "Festive lounge with warm lighting"
+                }
               ],
               "prev_label": "Previous testimonial",
               "next_label": "Next testimonial",
@@ -728,6 +2481,36 @@
               "read_more": "Read more",
               "button_text": "View All Posts",
               "button_href": "/blog",
+              "search_title": "Search Blog",
+              "search_placeholder": "Search articles...",
+              "categories_title": "Categories",
+              "categories": [
+                {
+                  "name": "Event Planning",
+                  "count": "12"
+                },
+                {
+                  "name": "Corporate Events",
+                  "count": "8"
+                },
+                {
+                  "name": "Weddings",
+                  "count": "14"
+                },
+                {
+                  "name": "Event Decor",
+                  "count": "9"
+                },
+                {
+                  "name": "Tips & Guides",
+                  "count": "11"
+                }
+              ],
+              "recent_title": "Recent Posts",
+              "promo_title": "Plan Your Next Event",
+              "promo_text": "Share the date, the room, and the feeling you want. We will help you turn it into a clear plan.",
+              "promo_button": "Get a Quote",
+              "promo_href": "/quote",
               "items": [
                 {
                   "slug": "wedding-timeline",
@@ -739,9 +2522,39 @@
                     "Vendors do not need every private note. They need the cues that touch their work. Family needs the moments that cannot move. Guests need a room that never looks lost.",
                     "We write the run of show in plain time blocks, then keep one producer on the floor to call the next step. The couple stays in the day instead of managing it."
                   ],
-                  "image": "/images/svc-wedding.jpg",
+                  "image": "/images/svc-wedding.webp",
                   "image_alt": "Wedding floral setup",
-                  "href": "/blog/wedding-timeline"
+                  "href": "/blog/wedding-timeline",
+                  "intro": "A wedding stays calm when vendors, family, and guests are looking at the same clock. The timeline is that shared picture of the day.",
+                  "sections": [
+                    {
+                      "title": "1. One Clock for the Room",
+                      "text": "Write the day in plain time blocks. Guests sit, the ceremony starts, and dinner is served on the same sheet.",
+                      "image": "/images/svc-wedding.webp",
+                      "image_alt": "Wedding ceremony setup"
+                    },
+                    {
+                      "title": "2. Cues, Not Private Notes",
+                      "text": "Vendors only need the cues that touch their work. Family needs the moments that cannot move.",
+                      "image": "/images/gal-5.webp",
+                      "image_alt": "Wedding aisle"
+                    },
+                    {
+                      "title": "3. A Producer on the Floor",
+                      "text": "One person calls the next step so the couple can stay in the day instead of managing it.",
+                      "image": "/images/event-4.webp",
+                      "image_alt": "Reception table"
+                    }
+                  ],
+                  "tip_label": "Pro Tip",
+                  "tip": "Share the timeline the night before. A printed copy at the venue saves the first hour of questions.",
+                  "takeaways_title": "Key Takeaways",
+                  "takeaways": [
+                    "Keep one shared timeline.",
+                    "Give vendors only their cues.",
+                    "Protect the moments that cannot move.",
+                    "Keep one producer on the floor."
+                  ]
                 },
                 {
                   "slug": "corporate-stage",
@@ -753,9 +2566,39 @@
                     "Sightlines, sound, and seating have to be decided together. A wide stage with a narrow aisle still feels scattered if guests cannot find their seats.",
                     "We walk the room before the program, mark the camera line, and time the breaks so the stage is ready when the room comes back."
                   ],
-                  "image": "/images/event-2.jpg",
+                  "image": "/images/event-2.webp",
                   "image_alt": "Ballroom prepared for a summit",
-                  "href": "/blog/corporate-stage"
+                  "href": "/blog/corporate-stage",
+                  "intro": "A corporate stage is more than a platform. The right setup keeps the audience engaged and makes sure the message lands.",
+                  "sections": [
+                    {
+                      "title": "1. Clear Sightlines for Every Guest",
+                      "text": "Design the stage height and layout so every attendee has an unobstructed view, whether they sit in the front row or at the back.",
+                      "image": "/images/event-2.webp",
+                      "image_alt": "Conference seating and screens"
+                    },
+                    {
+                      "title": "2. High-Quality Sound",
+                      "text": "Crisp and balanced audio keeps speakers clear across the room, without distractions or technical gaps.",
+                      "image": "/images/svc-corporate.webp",
+                      "image_alt": "Corporate stage"
+                    },
+                    {
+                      "title": "3. Smart Seating Arrangement",
+                      "text": "Choose theatre, classroom, or round tables based on the session, whether it is a keynote, training, or a conversation.",
+                      "image": "/images/gal-1.webp",
+                      "image_alt": "Seated event room"
+                    }
+                  ],
+                  "tip_label": "Pro Tip",
+                  "tip": "Use a central stage and tiered seating for large events to maximize visibility and engagement.",
+                  "takeaways_title": "Key Takeaways",
+                  "takeaways": [
+                    "Ensure clear and comfortable sightlines.",
+                    "Invest in reliable, high-quality sound.",
+                    "Choose a seating layout that matches your event format.",
+                    "Work with an experienced event team for a seamless experience."
+                  ]
                 },
                 {
                   "slug": "show-lighting",
@@ -767,9 +2610,39 @@
                     "We plan a short cue list: doors, walk-on, the chorus, and the encore. Each cue has a reason, and the booth calls them from the same run of show as the stage.",
                     "When the room goes dark, the audience should know exactly where to look. That is the job of the light, not the volume of the fixtures."
                   ],
-                  "image": "/images/event-3.jpg",
+                  "image": "/images/event-3.webp",
                   "image_alt": "Concert stage lights",
-                  "href": "/blog/show-lighting"
+                  "href": "/blog/show-lighting",
+                  "intro": "Lighting should point at the moment, not wash the whole room. A short cue list does more than a wall of color.",
+                  "sections": [
+                    {
+                      "title": "1. Light the Moment",
+                      "text": "Doors, walk-on, the chorus, and the encore each need a reason. The audience should know where to look.",
+                      "image": "/images/event-3.webp",
+                      "image_alt": "Concert lights"
+                    },
+                    {
+                      "title": "2. Share the Cue Sheet",
+                      "text": "The booth and the stage should call the same list, so a late cue does not surprise the room.",
+                      "image": "/images/svc-concert.webp",
+                      "image_alt": "Live show stage"
+                    },
+                    {
+                      "title": "3. Leave the Rest Dark",
+                      "text": "A few focused fixtures carry the night better than lighting every aisle.",
+                      "image": "/images/gal-3.webp",
+                      "image_alt": "Stage at night"
+                    }
+                  ],
+                  "tip_label": "Pro Tip",
+                  "tip": "Walk the room in the dark before doors. If you cannot find the stage, the cue list is not ready.",
+                  "takeaways_title": "Key Takeaways",
+                  "takeaways": [
+                    "Light the moment, not the whole room.",
+                    "Keep the cue list short.",
+                    "Share one sheet with the booth and the stage.",
+                    "Check the dark room before doors."
+                  ]
                 }
               ]
             },
@@ -786,28 +2659,147 @@
               "eyebrow": "Get a Quote",
               "title": "Tell Us About",
               "title_accent": "Your Event",
-              "description": "Share a few details and we will come back with a clear plan for the day.",
+              "description": "Share a few details about your event, and our team will get back to you with a tailored quote.",
+              "form_text": "Share a few details about your event, and our team will get back to you with a tailored quote.",
               "points": [
                 "Weddings, shows, and corporate gatherings",
                 "A timeline built around your guests",
                 "One team from the first call to the last cue"
               ],
-              "submit_text": "Request Quote",
+              "groups": [
+                {
+                  "id": "personal",
+                  "number": "01",
+                  "title": "Personal Details"
+                },
+                {
+                  "id": "event",
+                  "number": "02",
+                  "title": "Event Details"
+                },
+                {
+                  "id": "requirements",
+                  "number": "03",
+                  "title": "Your Requirements"
+                }
+              ],
+              "image": "/images/contact.webp",
+              "image_alt": "Floral centerpiece on a candlelit table",
+              "image_caption": "Exceptional Events Begin Here",
+              "next_title": "What Happens Next?",
+              "steps": [
+                {
+                  "title": "Share your requirements",
+                  "text": "Tell us about your event, ideas, and preferences through the form."
+                },
+                {
+                  "title": "We discuss your vision",
+                  "text": "Our team will get in touch to understand your needs and explore the best possibilities."
+                },
+                {
+                  "title": "Receive a tailored proposal",
+                  "text": "We'll share a customized plan and quote, curated specifically for your event."
+                }
+              ],
+              "privacy": "Your information is kept private and will only be used to respond to your quote request.",
+              "submit_text": "Request a Quote",
               "success_text": "Thank you. This demo form does not send data yet.",
               "fields": [
-                { "name": "name", "label": "Your Name", "type": "text", "required": true },
-                { "name": "email", "label": "Email Address", "type": "email", "required": true },
-                { "name": "phone", "label": "Phone Number", "type": "tel", "required": true },
-                { "name": "event_date", "label": "Event Date", "type": "date", "required": true },
+                {
+                  "name": "name",
+                  "label": "Full Name",
+                  "placeholder": "Enter your full name",
+                  "type": "text",
+                  "required": true,
+                  "group": "personal"
+                },
+                {
+                  "name": "email",
+                  "label": "Email Address",
+                  "placeholder": "Enter your email address",
+                  "type": "email",
+                  "required": true,
+                  "group": "personal"
+                },
+                {
+                  "name": "phone",
+                  "label": "Phone Number",
+                  "placeholder": "Enter your phone number",
+                  "type": "tel",
+                  "required": true,
+                  "group": "personal"
+                },
+                {
+                  "name": "company",
+                  "label": "Company (Optional)",
+                  "placeholder": "Enter your company name",
+                  "type": "text",
+                  "required": false,
+                  "group": "personal"
+                },
                 {
                   "name": "event_type",
                   "label": "Event Type",
+                  "placeholder": "Select event type",
                   "type": "select",
                   "required": true,
-                  "options": ["Wedding", "Corporate", "Concert", "Exhibition", "Brand Launch", "Other"]
+                  "group": "event",
+                  "options": [
+                    "Wedding",
+                    "Corporate",
+                    "Concert",
+                    "Exhibition",
+                    "Brand Launch",
+                    "Other"
+                  ]
                 },
-                { "name": "guests", "label": "Guest Count", "type": "number", "required": false },
-                { "name": "message", "label": "Event Details", "type": "textarea", "required": true }
+                {
+                  "name": "event_date",
+                  "label": "Event Date",
+                  "placeholder": "Select event date",
+                  "type": "date",
+                  "required": true,
+                  "group": "event"
+                },
+                {
+                  "name": "location",
+                  "label": "Event Location",
+                  "placeholder": "Enter event location (city, venue, etc.)",
+                  "type": "text",
+                  "required": true,
+                  "group": "event"
+                },
+                {
+                  "name": "guests",
+                  "label": "Estimated Guests",
+                  "placeholder": "Enter number of guests",
+                  "type": "number",
+                  "required": true,
+                  "group": "event"
+                },
+                {
+                  "name": "budget",
+                  "label": "Estimated Budget",
+                  "placeholder": "Select estimated budget",
+                  "type": "select",
+                  "required": true,
+                  "group": "event",
+                  "options": [
+                    "Under $5,000",
+                    "$5,000 – $15,000",
+                    "$15,000 – $40,000",
+                    "$40,000 – $100,000",
+                    "$100,000+"
+                  ]
+                },
+                {
+                  "name": "message",
+                  "label": "Tell us about your vision",
+                  "placeholder": "Share your ideas, preferences, or any specific requirements for your event...",
+                  "type": "textarea",
+                  "required": true,
+                  "group": "requirements"
+                }
               ]
             },
             "contact": {
@@ -826,7 +2818,7 @@
               "hours_label": "Working Hours",
               "submit_text": "Send Enquiry",
               "success_text": "Thank you. This demo form does not send data yet.",
-              "image": "/images/contact.jpg",
+              "image": "/images/contact.webp",
               "image_alt": "Floral centerpiece on a dining table",
               "phone": "+100000000000",
               "phone_href": "tel:+100000000000",
@@ -876,6 +2868,354 @@
                   "required": true
                 }
               ]
+            },
+            "policies": {
+              "id": "policies",
+              "aside_title": "On This Page",
+              "badge": "Illustrative policy content",
+              "card_button": "Contact Our Team",
+              "card_href": "/contact",
+              "bar_button": "Contact Us",
+              "bar_href": "/contact",
+              "items": [
+                {
+                  "slug": "privacy-policy",
+                  "title": "Privacy Policy",
+                  "updated": "Policy template • Last updated: [Date]",
+                  "intro": "This Privacy Policy is a template that illustrates how Showfinity Event Management can describe its approach to personal information. It explains, in general terms, what may be collected, how it may be used, and the choices a visitor may have. Replace this sample with your actual practices.",
+                  "card_title": "Your privacy matters",
+                  "card_text": "We are committed to being clear about how your information is handled.",
+                  "bar_title": "Questions about your privacy?",
+                  "bar_text": "If you have any questions about this Privacy Policy or how your information is handled, we are here to help.",
+                  "sections": [
+                    {
+                      "title": "Introduction",
+                      "text": "This section introduces the purpose of the Privacy Policy and how information may be handled when you visit the website, ask about a service, or write to us."
+                    },
+                    {
+                      "title": "Information We Collect",
+                      "text": "This section describes, in general terms, the types of information that may be collected.",
+                      "points": [
+                        "Information you provide, such as your name, email address, phone number, and event details.",
+                        "Information collected through your use of the website, such as pages visited, device type, or browser type.",
+                        "Other information you choose to share, such as preferences for your event."
+                      ]
+                    },
+                    {
+                      "title": "How We Use Information",
+                      "text": "This section explains the general purposes for which information may be used.",
+                      "points": [
+                        "To respond to enquiries and share information about event services.",
+                        "To plan, coordinate, and deliver events based on the details you share.",
+                        "To improve the website, services, and the experience for clients and visitors."
+                      ]
+                    },
+                    {
+                      "title": "Cookies & Tracking",
+                      "text": "This section gives a general explanation of cookies and similar technologies, which may be used to remember preferences and understand how the site is used. You can usually manage cookies through your browser settings."
+                    },
+                    {
+                      "title": "Data Sharing",
+                      "text": "Information may be shared only when needed to run an event, such as with a venue, caterer, or other partner who is part of the plan. It is not sold as a mailing list."
+                    },
+                    {
+                      "title": "Data Security",
+                      "text": "Reasonable care is used to protect information from unauthorized access, loss, or misuse. No online form can promise perfect security."
+                    },
+                    {
+                      "title": "Your Privacy Choices",
+                      "text": "You may ask what information is held, request a correction, or ask us to stop using your details for follow-up. Use the contact page to send that request."
+                    },
+                    {
+                      "title": "Contact Us",
+                      "text": "Questions about this policy can be sent through the contact page. This template does not create a legal promise until it is reviewed for your business."
+                    }
+                  ]
+                },
+                {
+                  "slug": "refund-policy",
+                  "title": "Refund Policy",
+                  "updated": "Policy template • Last updated: [Date]",
+                  "intro": "This Refund Policy is a sample that shows how Showfinity Event Management can explain deposits, cancellations, and refunds. Dates, amounts, and exceptions should be replaced with the terms you actually offer.",
+                  "card_title": "Clear before you book",
+                  "card_text": "Refunds depend on the date, the work already done, and the agreement for that event.",
+                  "bar_title": "Questions about a refund?",
+                  "bar_text": "If you need to change or cancel a date, write to us and we will explain what this sample policy would allow.",
+                  "sections": [
+                    {
+                      "title": "Introduction",
+                      "text": "A booking is confirmed only after the written quote is accepted. This page describes a sample approach to money already paid."
+                    },
+                    {
+                      "title": "Deposits",
+                      "text": "A deposit may be used to hold a date and to start planning. In this template, the deposit is kept if the date is released after planning has begun."
+                    },
+                    {
+                      "title": "Cancellations",
+                      "text": "If you cancel, the amount that can be returned depends on how close the event is and which vendors have already been booked.",
+                      "points": [
+                        "More than 60 days before the event: unused planning fees may be reviewed.",
+                        "Inside 60 days: costs already committed to venues or vendors may be non-refundable.",
+                        "A date that is released may be offered to another client."
+                      ]
+                    },
+                    {
+                      "title": "Rescheduling",
+                      "text": "One date change may be considered if the new date is open and vendors can move. Extra costs created by the change are billed separately."
+                    },
+                    {
+                      "title": "Refund Timeline",
+                      "text": "An approved refund in this template would be returned to the original payment method within a stated number of business days. This form does not process payments."
+                    },
+                    {
+                      "title": "Contact Us",
+                      "text": "Send the event date and the booking name through the contact page. This sample is not a substitute for the agreement signed for a specific event."
+                    }
+                  ]
+                },
+                {
+                  "slug": "disclaimer",
+                  "title": "Disclaimer",
+                  "updated": "Policy template • Last updated: [Date]",
+                  "intro": "This Disclaimer is sample wording. It explains that website content is general information about event services and is not a promise about a particular result, vendor, or legal outcome.",
+                  "card_title": "General information only",
+                  "card_text": "Pages on this site describe services. They are not a quote until a plan is confirmed in writing.",
+                  "bar_title": "Need a clarification?",
+                  "bar_text": "If a page is unclear, contact the team and ask about the specific event rather than relying on this template alone.",
+                  "sections": [
+                    {
+                      "title": "Introduction",
+                      "text": "Showfinity Event Management publishes this website to describe planning, design, and production services. The pages are for general reading."
+                    },
+                    {
+                      "title": "No Guarantee of Outcome",
+                      "text": "Photos, timelines, and descriptions show the kind of work the studio does. They do not guarantee the same room, weather, guest count, or result for every event."
+                    },
+                    {
+                      "title": "Quotes",
+                      "text": "Prices and availability on the site, if shown, are examples. A quote is valid only when it is sent for your date and confirmed in writing."
+                    },
+                    {
+                      "title": "Third Parties",
+                      "text": "Venues, artists, and vendors named or linked here are independent. Their own terms apply to the part of the event they deliver."
+                    },
+                    {
+                      "title": "Website Use",
+                      "text": "Information may change. A visitor should confirm details before making a decision that depends on them."
+                    },
+                    {
+                      "title": "Contact Us",
+                      "text": "Questions about this disclaimer can be sent through the contact page."
+                    }
+                  ]
+                },
+                {
+                  "slug": "terms-and-conditions",
+                  "title": "Terms & Conditions",
+                  "updated": "Policy template • Last updated: [Date]",
+                  "intro": "These Terms & Conditions are a template for how visitors may use the Showfinity website and how a sample booking conversation could work. They should be replaced with terms reviewed for your business.",
+                  "card_title": "Read before you enquire",
+                  "card_text": "Using the site means you understand this sample. A real event is governed by its own written agreement.",
+                  "bar_title": "Questions about these terms?",
+                  "bar_text": "If you want these sample terms explained before you send an enquiry, contact the team.",
+                  "sections": [
+                    {
+                      "title": "Introduction",
+                      "text": "These terms apply to the use of this website. They do not replace a signed event agreement."
+                    },
+                    {
+                      "title": "Using This Website",
+                      "text": "You may browse the pages for information about services. You may not copy the design, text, or images for another business without permission."
+                    },
+                    {
+                      "title": "Enquiries",
+                      "text": "Forms on this site are demonstrations. Submitting a form does not create a booking and does not send a contract.",
+                      "points": [
+                        "Share accurate dates, guest counts, and contact details.",
+                        "A reply, if sent, is a conversation, not a confirmation."
+                      ]
+                    },
+                    {
+                      "title": "Bookings",
+                      "text": "An event is held only when both sides accept a written plan, including the date, the scope, and the payment schedule."
+                    },
+                    {
+                      "title": "Client Responsibilities",
+                      "text": "The host provides timely decisions, site access, and approvals so the plan can stay on schedule."
+                    },
+                    {
+                      "title": "Limitation",
+                      "text": "To the extent a template like this can say so, the studio is not liable for losses caused by a venue, weather, or a choice the client makes after the plan is set."
+                    },
+                    {
+                      "title": "Contact Us",
+                      "text": "Questions about these terms can be sent through the contact page."
+                    }
+                  ]
+                }
+              ]
+            },
+            "careers": {
+              "id": "careers",
+              "eyebrow": "Life at Showfinity",
+              "description": "A collaborative, creative, and high-energy workplace where ideas turn into extraordinary events. We value people, passion, and the power of great teamwork.",
+              "image": "/images/svc-corporate.webp",
+              "image_alt": "Team in conversation during an event planning meeting",
+              "perks_title": "Why Work With Us?",
+              "perks": [
+                {
+                  "icon": "spark",
+                  "title": "Meaningful Events",
+                  "text": "Work on diverse, high-impact events that create lasting experiences."
+                },
+                {
+                  "icon": "users",
+                  "title": "Supportive Team",
+                  "text": "Collaborate with talented, passionate professionals who value your ideas."
+                },
+                {
+                  "icon": "chart",
+                  "title": "Growth & Learning",
+                  "text": "Build new skills, take on exciting challenges, and advance your career."
+                },
+                {
+                  "icon": "scale",
+                  "title": "Work-Life Balance",
+                  "text": "A people-first culture that respects your time, well-being, and creativity."
+                }
+              ],
+              "openings_title": "Current Openings",
+              "openings_note": "Example opportunities at Showfinity.",
+              "apply_label": "Apply Now",
+              "roles": [
+                {
+                  "id": "event-coordinator",
+                  "title": "Event Coordinator",
+                  "category": "Operations",
+                  "icon": "briefcase",
+                  "text": "Help plan, coordinate and execute seamless events from start to finish."
+                },
+                {
+                  "id": "creative-designer",
+                  "title": "Creative Designer",
+                  "category": "Creative",
+                  "icon": "palette",
+                  "text": "Create compelling visuals and brand experiences for our events."
+                },
+                {
+                  "id": "digital-marketing",
+                  "title": "Digital Marketing Executive",
+                  "category": "Marketing",
+                  "icon": "megaphone",
+                  "text": "Drive event visibility and engagement across digital platforms."
+                }
+              ],
+              "form_title": "Apply for This Position",
+              "form_text": "Complete the form below to apply for the selected role.",
+              "form_badge": "Sample application form",
+              "applying_label": "Applying for:",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Full Name",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Enter your full name"
+                },
+                {
+                  "name": "email",
+                  "label": "Email Address",
+                  "type": "email",
+                  "required": true,
+                  "placeholder": "Enter your email address"
+                },
+                {
+                  "name": "phone",
+                  "label": "Phone Number",
+                  "type": "tel",
+                  "required": true,
+                  "placeholder": "Enter your phone number"
+                },
+                {
+                  "name": "city",
+                  "label": "Current City",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Enter your current city"
+                },
+                {
+                  "name": "experience",
+                  "label": "Years of Experience",
+                  "type": "select",
+                  "required": true,
+                  "placeholder": "Select years of experience",
+                  "options": [
+                    "0-1 years",
+                    "1-3 years",
+                    "3-5 years",
+                    "5+ years"
+                  ]
+                },
+                {
+                  "name": "qualification",
+                  "label": "Highest Qualification",
+                  "type": "select",
+                  "required": true,
+                  "placeholder": "Select your highest qualification",
+                  "options": [
+                    "High school",
+                    "Bachelor's degree",
+                    "Master's degree",
+                    "Other"
+                  ]
+                }
+              ],
+              "resume_label": "Resume / CV",
+              "resume_action": "Click to upload or drag and drop",
+              "resume_hint": "PDF, DOC, DOCX • Max 5 MB",
+              "cover_label": "Cover Message",
+              "cover_placeholder": "Tell us why you're interested in this role and in being part of Showfinity...",
+              "consent_before": "I agree to the",
+              "consent_link": "Privacy Policy",
+              "consent_after": "and consent to the processing of my application.",
+              "privacy_href": "/privacy-policy",
+              "submit_text": "Submit Application",
+              "success_text": "Thank you. This demo form does not send applications yet.",
+              "side_image": "/team/2.webp",
+              "side_image_alt": "Showfinity team member",
+              "process_title": "Application Process",
+              "process_text": "A simple and transparent process to help us get to know you better.",
+              "steps": [
+                {
+                  "title": "Submit your CV",
+                  "text": "Complete the application form with your details and resume."
+                },
+                {
+                  "title": "Application review",
+                  "text": "Our team reviews your application and shortlists suitable profiles."
+                },
+                {
+                  "title": "Interview",
+                  "text": "Shortlisted candidates will be invited for an interview to discuss the role and your experience."
+                }
+              ]
+            },
+            "thankYou": {
+              "id": "thank-you",
+              "title": "Thank You",
+              "text": "Your message is noted. This is a demo form, so nothing was sent. We will be in touch when a real enquiry reaches the team.",
+              "button_text": "Back to Home",
+              "button_href": "/"
+            },
+            "notFound": {
+              "id": "not-found",
+              "code": "404",
+              "title": "This page is not on the plan",
+              "text": "The link may be old, or the page was never added. Head home, or write to the team if you were looking for an event.",
+              "home_text": "Back to Home",
+              "home_href": "/",
+              "contact_text": "Contact Us",
+              "contact_href": "/contact"
             }
           }
         }

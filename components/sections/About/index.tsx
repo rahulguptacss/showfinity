@@ -4,11 +4,14 @@ import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import type { AboutData } from "../../types";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function About({ data }: { data: AboutData }) {
+  const pathname = usePathname();
+  const showButton = pathname !== "/about";
 
   return (
     <section id={data.id} className="overflow-hidden bg-white px-4 py-10 sm:px-6 sm:py-14">
@@ -51,14 +54,16 @@ export default function About({ data }: { data: AboutData }) {
             {data.description}
           </motion.p>
 
-          <motion.div initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mt-7 flex justify-start">
-            <Link href={data.button_href} className="group inline-flex items-center rounded-full border border-[#C5A059]/80 bg-[#800020] py-1 pr-1 pl-4 text-sm font-semibold text-white">
-              {data.button_text}
-              <span className="ml-3 grid h-8 w-8 place-items-center rounded-full bg-[#C5A059] text-[#151515] transition-transform duration-300 group-hover:rotate-45">
-                <ArrowUpRight className="h-4 w-4" />
-              </span>
-            </Link>
-          </motion.div>
+          {showButton ? (
+            <motion.div initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mt-7 flex justify-start">
+              <Link href={data.button_href} className="group inline-flex items-center rounded-full border border-[#C5A059]/80 bg-[#800020] py-1 pr-1 pl-4 text-sm font-semibold text-white">
+                {data.button_text}
+                <span className="ml-3 grid h-8 w-8 place-items-center rounded-full bg-[#C5A059] text-[#151515] transition-transform duration-300 group-hover:rotate-45">
+                  <ArrowUpRight className="h-4 w-4" />
+                </span>
+              </Link>
+            </motion.div>
+          ) : null}
         </div>
       </div>
     </section>

@@ -37,7 +37,7 @@ function Count({ value }: { value: number }) {
 
 export default function Statistics({ data }: { data: StatisticsData }) {
   return (
-    <section id={data.id} className="bg-white px-4 pb-10 sm:px-6 sm:pb-14">
+    <section id={data.id} className="bg-white px-4 pt-10 pb-10 sm:px-6 sm:pt-14 sm:pb-14">
       <div className="mx-auto grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {data.items.map((stat, index) => {
           const Icon = statIcons[stat.icon];
