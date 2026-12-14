@@ -229,6 +229,7 @@
                 { "key": "BreadcrumbSection", "component": "Breadcrumb" },
                 { "key": "AboutSection", "component": "About" },
                 { "key": "StatisticsSection", "component": "Statistics" },
+                { "key": "WhySection", "component": "Why" },
                 { "key": "TeamSection", "component": "Team" }
               ]
             },
